@@ -743,3 +743,19 @@ a { text-decoration: none; color: inherit; }
 @keyframes floatup { 0%,100% { transform: translateY(4px); opacity: .6; } 50% { transform: translateY(-10px); opacity: 1; } }
 .fit__col--no .fit__svg { filter: saturate(.85); }
 @media (prefers-reduced-motion: reduce) { .a-shake, .a-drop, .a-clock, .a-float, .a-zig, .fit__svg .a-twinkle, .fit__svg .a-pill { animation: none !important; } }
+
+/* ============================================================
+   AJUSTES v9 — tarjeta: pilares y bonus de IA
+   ============================================================ */
+.plan__pillars { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 18px 0 0; }
+.plan__pillars li {
+  font-size: .82rem; font-weight: 600; color: #fff; padding: 6px 13px; border-radius: 999px;
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28);
+}
+.plan--vip .plan__features li.plan__bonus {
+  background: linear-gradient(100deg, #F8D5DD, #fff 45%, #F8D5DD); background-size: 220% 100%;
+  border: 1.5px dashed var(--bordo); animation: badgesheen 5s linear infinite;
+}
+.plan__bonus strong { color: var(--bordo); font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .plan--vip .plan__features li.plan__bonus { animation: none !important; } }
+@media (max-width: 480px) { .plan__pillars { gap: 6px; } .plan__pillars li { font-size: .74rem; padding: 6px 10px; } }
