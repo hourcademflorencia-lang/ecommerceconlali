@@ -759,3 +759,12 @@ a { text-decoration: none; color: inherit; }
 .plan__bonus strong { color: var(--bordo); font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { .plan--vip .plan__features li.plan__bonus { animation: none !important; } }
 @media (max-width: 480px) { .plan__pillars { gap: 6px; } .plan__pillars li { font-size: .74rem; padding: 6px 10px; } }
+
+/* Footer: Instagram + YouTube */
+.footer__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 10px; }
+.footer__links .footer__ig { margin-bottom: 0; }
+@media (max-width: 480px) {
+  .footer__links { flex-wrap: nowrap; gap: 8px; }
+  .footer__links .footer__ig { padding: 7px 12px; font-size: .8rem; gap: 6px; white-space: nowrap; }
+  .footer__links .footer__ig svg { width: 15px; height: 15px; }
+}
