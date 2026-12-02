@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+# Buscadores con IA y asistentes: permitidos para que puedan citar el sitio
 User-agent: GPTBot
 Allow: /
 User-agent: OAI-SearchBot
